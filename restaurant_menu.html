@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>La Bella Pasta</title>
+    </head>
+    <body>
+        <header>
+            <img alt="italian food" id="header-img" src="https://media.istockphoto.com/id/1227415751/photo/full-table-of-italian-meals-on-plates-pizza-pasta-ravioli-carpaccio-caprese-salad-and-tomato.jpg?s=612x612&w=0&k=20&c=0qCRhYGQw0w6ahhVX-4ezayA9r81A81cwbPDbgRlC5s=">
+            <h1>La Bella Pasta</h1>
+            <nav>
+                <ul>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#order-form">Place Your Order</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="menu">
+                <h2>Menu</h2>
+                <article>
+                    <figure><img alt="Carbonara" width="300" src="https://media.istockphoto.com/id/1142391463/pl/zdj%C4%99cie/makaron-carbonara.jpg?s=612x612&w=0&k=20&c=7dLfNJHCWKi6Y0uPcwnFVxNlO3SozMAVu7zDBPG7Y7U="></figure>
+                    <h3>Spaghetti Carbonara</h3>
+                    <p>Classic spaghetti tossed in a creamy egg sauce with pancetta and Parmesan cheese.</p>
+                    <p>Price: <i>$11.00</i></p>
+                </article>
+                <article>
+                    <figure><img alt="Lasagna al Forno" width="300" src="https://tastefullyvikkie.com/wp-content/uploads/2023/08/lasagna-al-forno-104.jpg"></figure>
+                    <h3>Lasagna al Forno</h3>
+                    <p>Layered pasta with ground beef, béchamel, and rich tomato sauce, baked to perfection.</p>
+                    <p>Price: <i>$13.50</i></p>
+                </article>
+                <article>
+                    <figure><img alt="Penne Arrabbiata" width="300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQDEoYPPeaIoCf86TGiB8DOWoMjS2E70cVIA&s"></figure>
+                    <h3>Penne Arrabbiata</h3>
+                    <p>Penne pasta in a spicy tomato sauce with chili flakes and olive oil.</p>
+                    <p>Price: <i>$10.00</i></p>
+                </article>
+            </section>
+            <section id="order-form">
+                <h2>Place Your order</h2>
+                <form>
+                    <label for="carbonara">Spaghetti Carbonara</label><input type="number" id="carbonara" min="0"><br>
+                    <label for="lasagna">Lasagna al Forno</label><input type="number" id="lasagna" min="0"><br>
+                    <label for="arrabbiata">Penne Arrabbiata</label><input type="number" id="arrabbiata" min="0"><br>
+                    <p>Add-on options</p>
+                    <label for="parmesan">Extra Parmesan (<i>+$1.00</i>)</label><input id="parmesan" type="checkbox"><br>
+                    <label for="bread">Garlic Bread (<i>+$2.00</i>)</label><input id="bread" type="checkbox"><br>
+                    <label for="sauce">Tomato Sauce on the Side (<i>+$0.50</i>)</label><input id="sauce" type="checkbox"><br>
+                    <p>Drink options</p>
+                    <label for="water">Mineral Water (<i>+$2.00</i>)</label><input id="water" type="radio" name="drink"><br>
+                    <label for="cola">Coca-Cola (<i>+$3.50</i>)</label><input id="cola" type="radio" name="drink"><br>
+                    <label for="lemonade">Lemonade (<i>+$3.00</i>)</label><input id="lemonade" type="radio" name="drink"><br>
+                    <label for="extras">Special requests (e.g., no onions, extra sauce):</label><br>
+                    <textarea id="extras"></textarea><br>
+                    <input type="submit" value="Go To Checkout">
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>Made with love by Rafał</p>
+        </footer>
+    </body>
+</html>
